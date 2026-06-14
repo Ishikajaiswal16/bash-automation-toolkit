@@ -156,6 +156,26 @@ This project demonstrates:
 * Git version control
 * Basic shell script testing
 
+
+## Screenshots
+
+### Health Monitor
+
+![Health Monitor](screenshots/health_monitor.jpg)
+
+### Log Parser
+
+![Log Parser](screenshots/sample_log.jpg)
+
+### Backup Script
+
+![Backup Script](screenshots/backup.jpg)
+
+### Test Execution
+
+![Tests](screenshots/test.jpg)
+
+
 ## Author
 
 Ishika Jaiswal
