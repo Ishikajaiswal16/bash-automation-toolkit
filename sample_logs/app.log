@@ -1,0 +1,5 @@
+INFO Login Successful
+WARN High Memory Usage
+ERROR Database Failure
+ERROR Timeout
+INFO Logout
